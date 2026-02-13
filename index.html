@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakruthi S| AI/ML Engineer</title>
+    <link rel="icon" type="image/x-icon" href="image.ico">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">portfolio.ai</div>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-image">
+                <img src="image.ico" alt="Prakruthi S">
+            </div>
+            <h1>Hi, I'm  <span class="highlight typewriter" id="typewriter"></span></h1>
+            <p>B.Tech AIML Graduate | Building Intelligent Solutions with Data</p>
+            <div class="tags">
+                <span>#NLP</span> <span>#ComputerVision</span> <span>#DeepLearning</span>
+            </div>
+            <a href="projects.html" class="btn">View My Work</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Prakruthi S. Built with passion for AI/ML.</p>
+    </footer>
+
+    <script>
+        // Typewriter Effect
+        const text = "Prakruthi S";
+        const typewriterElement = document.getElementById("typewriter");
+        let index = 0;
+
+        function typeWriter() {
+            if (index < text.length) {
+                typewriterElement.textContent += text.charAt(index);
+                index++;
+                setTimeout(typeWriter, 150);
+            }
+        }
+
+        // Start typewriter effect when page loads
+        window.addEventListener('load', () => {
+            setTimeout(typeWriter, 500);
+        });
+    </script>
+</body>
+</html>
